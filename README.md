@@ -20,10 +20,11 @@ Laden Sie die neueste Version unter [Releases](https://github.com/Pasta66/GenoGe
 
 - Erstellen und Bearbeiten von Genogrammen nach McGoldrick & Gerson Standards
 - Intuitive Drag & Drop Bedienung
+- Timeline-Ansicht
 - Speichern und Laden (.geno Format)
 - Export als PDF oder Bild
 - Verschlüsselte Speicherung
-- Freihand-Zeichnung für Annotationen
+- Freihand-Zeichnung und Notiz-Funktion für Annotationen
 
 ## Support
 
